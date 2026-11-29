@@ -1,0 +1,202 @@
+[
+  {
+    "id": "Q01",
+    "question": "Quelle est la pression maximale admissible (PMA) de la pompe centrifuge PX-250-H ?",
+    "type": "factuelle",
+    "expected_documents": ["fiche_caracteristiques_pompe_v2", "manuel_pompe_px250"],
+    "expected_pages": [2],
+    "famille": "pompes",
+    "difficulte": "facile",
+    "note": "Valeur de reference : 10 bar dans la fiche caracteristiques v2"
+  },
+  {
+    "id": "Q02",
+    "question": "Quelle est la periodicite de remplacement de la garniture mecanique de la PX-250-H ?",
+    "type": "contradictoire",
+    "expected_documents": ["guide_etancheite_pompe_v1", "fiche_caracteristiques_pompe_v2"],
+    "expected_pages": [2],
+    "famille": "pompes",
+    "difficulte": "difficile",
+    "note": "Contradiction deliberee : 4000h dans guide_etancheite_v1 vs 6000h dans fiche_caracteristiques_v2"
+  },
+  {
+    "id": "Q03",
+    "question": "Comment proceder au remplacement de la garniture mecanique sur la pompe PX-250-H ?",
+    "type": "procedure",
+    "expected_documents": ["proc_garniture_pompe", "guide_selection_garnitures"],
+    "expected_pages": [2],
+    "famille": "pompes",
+    "difficulte": "moyenne",
+    "note": "Procedure PP-PMP-001 avec etapes de consignation"
+  },
+  {
+    "id": "Q04",
+    "question": "Que signifie le code alarme E05 sur la pompe PX-250-H et quelle action corrective effectuer ?",
+    "type": "factuelle",
+    "expected_documents": ["codes_alarme_pompe", "proc_cavitation_pompe", "historique_pompe_px250"],
+    "expected_pages": [1, 2],
+    "famille": "pompes",
+    "difficulte": "moyenne",
+    "note": "Code E05 : cavitation ou desamorcage. L'historique confirme une intervention recente."
+  },
+  {
+    "id": "Q05",
+    "question": "Quels sont les EPI obligatoires pour intervenir sur la pompe PX-250-H ?",
+    "type": "securite",
+    "expected_documents": ["fiche_secu_consignation_pompe", "proc_garniture_pompe"],
+    "expected_pages": [2],
+    "famille": "pompes",
+    "difficulte": "moyenne",
+    "note": "Document HSE restreint : visible seulement pour responsables et admin"
+  },
+  {
+    "id": "Q06",
+    "question": "Quelle est la procedure de consignation electrique du compresseur AC-90 avant intervention ?",
+    "type": "securite",
+    "expected_documents": ["fiche_secu_consignation_comp", "manuel_compresseur_ac90"],
+    "expected_pages": [2],
+    "famille": "compresseurs",
+    "difficulte": "moyenne",
+    "note": "Document HSE restreint famille 2"
+  },
+  {
+    "id": "Q07",
+    "question": "Quelle est la periodicite de vidange de l'huile du compresseur AC-90 ?",
+    "type": "contradictoire",
+    "expected_documents": ["guide_analyse_huile_comp_v1", "fiche_technique_comp_v2"],
+    "expected_pages": [2],
+    "famille": "compresseurs",
+    "difficulte": "difficile",
+    "note": "Contradiction deliberee : 4000h dans guide_analyse_v1 vs 8000h dans fiche_technique_v2"
+  },
+  {
+    "id": "Q08",
+    "question": "Comment identifier un defaut sur le circuit de refroidissement du compresseur AC-90 d'apres le schema ?",
+    "type": "visuelle",
+    "expected_documents": ["schema_circuit_air_huile_comp", "proc_temperature_refoulement_comp"],
+    "expected_pages": [2],
+    "famille": "compresseurs",
+    "difficulte": "moyenne",
+    "note": "Reponse basee sur le schema technique ST-CMP-004"
+  },
+  {
+    "id": "Q09",
+    "question": "Quelle est la procedure de remplacement des roulements et realignement de la pompe ?",
+    "type": "procedure",
+    "expected_documents": ["proc_roulement_alignement_pompe", "notice_mesure_vibration_thermo"],
+    "expected_pages": [2, 3],
+    "famille": "pompes",
+    "difficulte": "moyenne",
+    "note": "Procedure PC-PMP-002 incluant mesures vibratoires"
+  },
+  {
+    "id": "Q10",
+    "question": "Comment lire le schema unifilaire de l'armoire de commande de la pompe PX-250-H ?",
+    "type": "visuelle",
+    "expected_documents": ["schema_elec_armoire_pompe", "codes_protection_armoire_pompe"],
+    "expected_pages": [2],
+    "famille": "pompes",
+    "difficulte": "moyenne",
+    "note": "Schema ST-PMP-005 avec calibres de protection pour moteur 55 kW"
+  },
+  {
+    "id": "Q11",
+    "question": "Quels sont les codes d'erreur du controleur electronique AC-90 et leurs actions correctives ?",
+    "type": "factuelle",
+    "expected_documents": ["codes_alarme_compresseur", "notice_controleur_ac90"],
+    "expected_pages": [1, 2],
+    "famille": "compresseurs",
+    "difficulte": "facile",
+    "note": "Tableau des codes A01 a A10"
+  },
+  {
+    "id": "Q12",
+    "question": "Quelle est la procedure de controle d'etancheite du reseau d'air comprime ?",
+    "type": "procedure",
+    "expected_documents": ["proc_etancheite_reseau_comp", "schema_circuit_air_huile_comp"],
+    "expected_pages": [2],
+    "famille": "compresseurs",
+    "difficulte": "facile",
+    "note": "Procedure PP-CMP-006 avec formule de calcul du debit de fuite"
+  },
+  {
+    "id": "Q13",
+    "question": "Comment realiser une thermographie infrarouge sur le bloc vis du compresseur ?",
+    "type": "visuelle",
+    "expected_documents": ["guide_thermo_vues_eclatees_comp", "notice_mesure_vibration_thermo"],
+    "expected_pages": [2, 3],
+    "famille": "compresseurs",
+    "difficulte": "difficile",
+    "note": "Guide avec figures thermographiques et vues eclatees"
+  },
+  {
+    "id": "Q14",
+    "question": "Quelle est la difference de logique de demarrage entre le variateur de vitesse de la pompe et le demarreur etoile-triangle du compresseur ?",
+    "type": "factuelle",
+    "expected_documents": ["schema_elec_demarreur_comp", "manuel_variateur_vf40"],
+    "expected_pages": [2],
+    "famille": "cross",
+    "difficulte": "difficile",
+    "note": "Question cross-famille comparant deux technologies de demarrage moteur"
+  },
+  {
+    "id": "Q15",
+    "question": "Quelles sont les regles de graissage des roulements de la pompe PX-250-H ?",
+    "type": "procedure",
+    "expected_documents": ["proc_graissage_pompe", "guide_maint_prev_pompe"],
+    "expected_pages": [2],
+    "famille": "pompes",
+    "difficulte": "facile",
+    "note": "Procedure PP-PMP-006 avec quantites de graisse par roulement"
+  },
+  {
+    "id": "Q16",
+    "question": "Comment interpreter un voyant orange allume sur le panneau de commande du compresseur B ?",
+    "type": "visuelle",
+    "expected_documents": ["photo_panneau_comp_b", "codes_alarme_compresseur", "notice_controleur_ac90"],
+    "expected_pages": [1],
+    "famille": "compresseurs",
+    "difficulte": "difficile",
+    "note": "Question photo : voyant orange correspond au code A01 (temperature)"
+  },
+  {
+    "id": "Q17",
+    "question": "Quels sont les intervalles de maintenance preventive recommandes pour le compresseur AC-90 ?",
+    "type": "factuelle",
+    "expected_documents": ["guide_maint_prev_compresseur", "fiche_technique_comp_v2"],
+    "expected_pages": [2],
+    "famille": "compresseurs",
+    "difficulte": "facile",
+    "note": "Plan de maintenance en quatre niveaux"
+  },
+  {
+    "id": "Q18",
+    "question": "Que faire si la temperature de refoulement du compresseur AC-90 depasse le seuil d'alarme ?",
+    "type": "procedure",
+    "expected_documents": ["proc_temperature_refoulement_comp", "codes_alarme_compresseur", "historique_compresseur_ac90"],
+    "expected_pages": [2, 3],
+    "famille": "compresseurs",
+    "difficulte": "moyenne",
+    "note": "Procedure PC-CMP-002 avec arbre de decision"
+  },
+  {
+    "id": "Q19",
+    "question": "Comment proceder a la mise en service electrique de la pompe PX-250-H apres remplacement du moteur ?",
+    "type": "procedure",
+    "expected_documents": ["manuel_mise_en_service_pompe", "schema_elec_armoire_pompe", "fiche_secu_consignation_pompe"],
+    "expected_pages": [2, 3],
+    "famille": "pompes",
+    "difficulte": "difficile",
+    "note": "Mise en service implique la consignation, le raccordement et le demarrage"
+  },
+  {
+    "id": "Q20",
+    "question": "Quels sont les symptomes et causes d'un phenomene de cavitation sur la pompe PX-250-H ?",
+    "type": "contradictoire",
+    "expected_documents": ["proc_cavitation_pompe", "manuel_pompe_px250", "codes_alarme_pompe"],
+    "expected_pages": [2, 3],
+    "famille": "pompes",
+    "difficulte": "moyenne",
+    "note": "Procedure PC-PMP-007 avec arbre de decision et code E05"
+  }
+]

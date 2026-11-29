@@ -1,0 +1,8 @@
+# Prevent CRLF conversion on binary documents and images (preserves PDF xref offsets)
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.pkl binary
+*.sqlite binary
